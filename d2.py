@@ -1,3 +1,4 @@
+#Tip calculator ! 
 print("Welcome to the tip calculator!")
 print("What is the total bill amount?")
 bill = float(input("$:"))
